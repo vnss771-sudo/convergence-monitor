@@ -1,26 +1,8 @@
 {
   "confidence": "low",
-  "convergence_score": 0.4,
+  "convergence_score": 0.2,
   "document_count": 20,
   "evidence": [
-    {
-      "matched_terms": [
-        "digital euro"
-      ],
-      "published_at": "2026-12-02T09:00:00Z",
-      "quality_flags": [
-        "incidental_relevance",
-        "limited_support",
-        "weak_keyword_match"
-      ],
-      "reason": "The scenario is mentioned incidentally because it matched 1 configured scenario term(s), below the central relevance threshold.",
-      "relevance": "incidental",
-      "source_category": "national_central_bank",
-      "source_id": "ecb",
-      "source_name": "European Central Bank",
-      "title": "ECB publishes new digital euro progress report",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-    },
     {
       "matched_terms": [
         "instant payments"
@@ -41,7 +23,7 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     }
   ],
-  "generated_at": "2026-12-02T09:00:00Z",
+  "generated_at": "2026-12-01T21:00:00Z",
   "limitations": [
     "This alert reports public-document convergence only.",
     "It does not infer intent, coordination, causation, or future events."
